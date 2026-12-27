@@ -18,7 +18,7 @@ Keep the pack in `table/`. When VPX saves a pack folder it keeps hidden files su
 
 ## Requirements
 
-- A recent **VPX 10.8.1 beta** that can open and save pack folders (see `tools/vpx-version.txt`). The pack format is still marked preliminary by the VPX team, so everyone should use the same build.
+- A recent **VPX 10.9 beta** that can open and save pack folders (see `tools/vpx-version.txt`). The pack format is still marked preliminary by the VPX team, so everyone should use the same build.
 - **VPinMAME 3.6** or newer, with the `gnr_300` ROM installed. The ROM is not included in this repo.
 - Git (on Windows, [Git for Windows](https://git-scm.com/download/win) or GitHub Desktop).
 
