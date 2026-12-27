@@ -1,0 +1,25 @@
+# VPX save leftovers
+*.bak
+*.bak/
+*.tmp
+
+# VPX runtime cache written inside the pack folder
+/cache/
+
+# Built outputs (published as release assets, never committed)
+/build/
+*.vpx
+*.vpz
+
+# Per-user settings and logs
+/user/
+*.ini
+*.log
+
+# ROMs and other archives we must not redistribute
+*.zip
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

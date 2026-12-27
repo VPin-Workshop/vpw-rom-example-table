@@ -1,0 +1,16 @@
+{
+  "$type": "collection",
+  "parts": [
+    "zCol_Rubber_Post040",
+    "zCol_Rubber_Post039",
+    "zCol_Rubber_Post037",
+    "zCol_Rubber_Post038",
+    "zCol_Rubber_Post033",
+    "zCol_Rubber_Post036",
+    "zCol_Rubber_Post035",
+    "zCol_Rubber_Post034"
+  ],
+  "fire_events": true,
+  "stop_single_events": false,
+  "group_elements": false
+}

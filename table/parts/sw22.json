@@ -1,0 +1,82 @@
+{
+  "$type": "trigger",
+  "center": {
+    "x": 582.8790283203125,
+    "y": 214.92626953125
+  },
+  "timer_enabled": false,
+  "timer_interval": 100,
+  "ui_locked": true,
+  "ui_visible": true,
+  "legacy_layer": 1,
+  "named_layer": "Main_Layer",
+  "part_group": "Main_Layer",
+  "dragpoints": [
+    {
+      "center": {
+        "x": 559.1888427734375,
+        "y": 186.93991088867188
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 551.49951171875,
+        "y": 239.1522979736328
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 601.7464599609375,
+        "y": 247.83692932128906
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 609.3411865234375,
+        "y": 196.31643676757813
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    }
+  ],
+  "anim_speed": 1.0,
+  "enabled": true,
+  "state_src_link": "",
+  "material": "Colour_Yellow",
+  "radius": 28.0,
+  "reflection_enabled": true,
+  "rotation": 8.0,
+  "scale_x": 0.699999988079071,
+  "scale_y": 0.699999988079071,
+  "shape": 6,
+  "surface": "",
+  "hit_height": 40.0,
+  "visible": true,
+  "wire_thickness": 0.0
+}

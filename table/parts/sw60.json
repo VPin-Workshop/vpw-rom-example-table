@@ -1,0 +1,95 @@
+{
+  "$type": "trigger",
+  "center": {
+    "x": 168.14212036132813,
+    "y": 124.9636001586914
+  },
+  "timer_enabled": false,
+  "timer_interval": 100,
+  "ui_locked": true,
+  "ui_visible": true,
+  "legacy_layer": 1,
+  "named_layer": "Main_Layer",
+  "part_group": "Main_Layer",
+  "dragpoints": [
+    {
+      "center": {
+        "x": 192.67376708984375,
+        "y": 81.3794937133789
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 154.6693115234375,
+        "y": 107.20364379882813
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 120.84192657470703,
+        "y": 137.6390380859375
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 162.6765899658203,
+        "y": 182.24412536621094
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 222.97866821289063,
+        "y": 131.9170684814453
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    }
+  ],
+  "anim_speed": 1.0,
+  "enabled": true,
+  "state_src_link": "",
+  "material": "Colour_Yellow",
+  "radius": 40.0,
+  "reflection_enabled": true,
+  "rotation": 47.0,
+  "scale_x": 0.800000011920929,
+  "scale_y": 0.800000011920929,
+  "shape": 1,
+  "surface": "",
+  "hit_height": 50.0,
+  "visible": false,
+  "wire_thickness": 0.0
+}

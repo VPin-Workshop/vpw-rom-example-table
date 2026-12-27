@@ -1,0 +1,32 @@
+{
+  "$type": "gate",
+  "center": {
+    "x": 79.86282348632813,
+    "y": 387.9277648925781
+  },
+  "timer_enabled": false,
+  "timer_interval": 100,
+  "ui_locked": true,
+  "ui_visible": false,
+  "legacy_layer": 7,
+  "named_layer": "Ramps_1",
+  "part_group": "Ramps_1",
+  "damping": 0.9599999785423279,
+  "elasticity": 0.30000001192092896,
+  "angle_max": 1.5707963705062866,
+  "angle_min": 0.0,
+  "type": 2,
+  "collidable": true,
+  "friction": 0.019999999552965164,
+  "gravity_factor": 0.25,
+  "show_bracket": true,
+  "visible": true,
+  "height": 58.0,
+  "height_scale": 25.57499885559082,
+  "length": 75.0,
+  "material": "Colour_Yellow",
+  "reflection_enabled": true,
+  "rotation": 220.0,
+  "surface": "RampG3",
+  "two_way": true
+}

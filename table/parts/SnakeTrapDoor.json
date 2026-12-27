@@ -1,0 +1,92 @@
+{
+  "$type": "surface",
+  "timer_enabled": true,
+  "timer_interval": 100,
+  "ui_locked": true,
+  "ui_visible": false,
+  "legacy_layer": 7,
+  "named_layer": "Ramps_1",
+  "part_group": "Ramps_1",
+  "dragpoints": [
+    {
+      "center": {
+        "x": 30.780256271362305,
+        "y": 691.46435546875
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 30.780256271362305,
+        "y": 752.46435546875
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 90.78026580810547,
+        "y": 752.46435546875
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 90.78026580810547,
+        "y": 691.46435546875
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": false,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    }
+  ],
+  "collidable": true,
+  "disable_lighting_below": 0.0,
+  "disable_lighting_top": 0.0,
+  "droppable": true,
+  "ui_show_texture": false,
+  "elasticity": 0.029999999329447746,
+  "elasticity_falloff": 0.0,
+  "flipbook": false,
+  "height_bottom": 180.0,
+  "hitEvent": false,
+  "height_top": 180.0,
+  "image": "",
+  "is_bottom_solid": false,
+  "physics_material": "",
+  "overwrite_physics": true,
+  "reflection_enabled": false,
+  "side_material": "Colour_Yellow",
+  "side_image": "",
+  "slingshot_animation": false,
+  "slingshot_force": 80.0,
+  "sling_shot_material": "",
+  "slingshot_threshold": 0.0,
+  "side_visible": true,
+  "threshold": 1.0,
+  "top_material": "Colour_Yellow",
+  "visible": true,
+  "friction": 0.0,
+  "scatter": 0.0
+}

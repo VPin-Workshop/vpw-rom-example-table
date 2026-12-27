@@ -1,0 +1,18 @@
+{
+  "$type": "collection",
+  "parts": [
+    "sw57",
+    "sw36",
+    "sw35",
+    "sw33",
+    "sw34",
+    "sw59",
+    "sw17",
+    "sw18",
+    "sw19",
+    "sw20"
+  ],
+  "fire_events": true,
+  "stop_single_events": false,
+  "group_elements": false
+}

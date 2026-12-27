@@ -1,0 +1,26 @@
+{
+  "$type": "collection",
+  "parts": [
+    "l141b",
+    "l140a",
+    "l140f",
+    "l140e",
+    "l140d",
+    "l140c",
+    "l140b",
+    "l141k",
+    "l141l",
+    "l141j",
+    "l141i",
+    "l141h",
+    "l141g",
+    "l141f",
+    "l141e",
+    "l141d",
+    "l141c",
+    "l141a"
+  ],
+  "fire_events": false,
+  "stop_single_events": false,
+  "group_elements": false
+}

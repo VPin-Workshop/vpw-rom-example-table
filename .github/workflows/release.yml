@@ -1,0 +1,30 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/validate_pack.py
+      - name: Build .vpz (the pack folder, zipped)
+        run: |
+          mkdir -p build
+          cd table
+          zip -r -X "../build/VPW ROM Example Table ${GITHUB_REF_NAME}.vpz" . -x "cache/*"
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" build/*.vpz LICENSE LICENSE-ASSETS.txt CREDITS.md \
+            --title "VPW ROM Example Table $GITHUB_REF_NAME" \
+            --notes "See CHANGELOG.md. The .vpx is built locally with VPinballX -Convert and attached by the release manager."

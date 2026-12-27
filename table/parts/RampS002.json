@@ -1,0 +1,143 @@
+{
+  "$type": "ramp",
+  "timer_enabled": false,
+  "timer_interval": 100,
+  "ui_locked": true,
+  "ui_visible": false,
+  "legacy_layer": 8,
+  "named_layer": "Ramps_2",
+  "part_group": "Ramps_2",
+  "dragpoints": [
+    {
+      "center": {
+        "x": 1031.5,
+        "y": 125.0
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 1031.5,
+        "y": 110.0989990234375
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 1027.917724609375,
+        "y": 86.87067413330078
+      },
+      "ui_locked": true,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 1018.7783203125,
+        "y": 66.70772552490234
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 997.9710693359375,
+        "y": 47.976768493652344
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 971.5703735351563,
+        "y": 38.11378479003906
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 932.0838012695313,
+        "y": 36.08335494995117
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 901.8031616210938,
+        "y": 36.0
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    }
+  ],
+  "alignment": 1,
+  "collidable": true,
+  "elasticity": 0.0,
+  "height_bottom": 180.0,
+  "hitEvent": true,
+  "height_top": 180.0,
+  "image": "",
+  "image_walls": true,
+  "physics_material": "zCol_MetalRamp",
+  "material": "Colour_Blue",
+  "overwrite_physics": false,
+  "depth_bias": 0.0,
+  "radius": 7.0,
+  "wire_distance_x": 39.0,
+  "wire_distance_y": 88.0,
+  "reflection_enabled": false,
+  "friction": 0.0,
+  "scatter": 0.0,
+  "visible": true,
+  "threshold": 2.0,
+  "type": 1,
+  "width_bottom": 55.0,
+  "width_top": 55.0,
+  "left_wall_height": 150.0,
+  "right_wall_height": 150.0,
+  "left_wall_height_visible": 20.0,
+  "right_wall_height_visible": 20.0
+}

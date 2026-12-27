@@ -1,0 +1,8 @@
+{
+  "$type": "image",
+  "import_path": "sidewood_h_black.png",
+  "width": 1024,
+  "height": 50,
+  "alpha_test": 1.0,
+  "opaque": true
+}

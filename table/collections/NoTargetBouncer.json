@@ -1,0 +1,10 @@
+{
+  "$type": "collection",
+  "parts": [
+    "zCol_Rubber_RightSling",
+    "zCol_Rubber_LeftSling"
+  ],
+  "fire_events": true,
+  "stop_single_events": false,
+  "group_elements": false
+}

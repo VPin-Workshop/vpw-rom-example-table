@@ -1,0 +1,11 @@
+{
+  "$type": "collection",
+  "parts": [
+    "Gate1",
+    "Gate001",
+    "Gate2"
+  ],
+  "fire_events": true,
+  "stop_single_events": false,
+  "group_elements": false
+}

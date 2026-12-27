@@ -1,0 +1,27 @@
+# Store pack files byte-for-byte as VPX wrote them (no line ending conversion),
+# so a Windows checkout never shows every file as changed.
+table/** -text
+
+# Text that Git should still diff
+table/**/*.json diff
+table/**/*.vbs  diff
+
+# Binary assets: never diff or auto-merge
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.exr  binary
+*.hdr  binary
+*.bmp  binary
+*.wav  binary
+*.ogg  binary
+*.mp3  binary
+*.glb  binary
+*.ttf  binary
+*.otf  binary
+
+# Repo docs and tooling
+*.md  text eol=lf
+*.yml text eol=lf
+*.py  text eol=lf

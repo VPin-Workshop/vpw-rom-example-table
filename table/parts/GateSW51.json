@@ -1,0 +1,32 @@
+{
+  "$type": "gate",
+  "center": {
+    "x": 402.23004150390625,
+    "y": 630.5573120117188
+  },
+  "timer_enabled": false,
+  "timer_interval": 100,
+  "ui_locked": true,
+  "ui_visible": true,
+  "legacy_layer": 1,
+  "named_layer": "Main_Layer",
+  "part_group": "Main_Layer",
+  "damping": 0.9850000143051147,
+  "elasticity": 0.30000001192092896,
+  "angle_max": 1.5707963705062866,
+  "angle_min": 0.0,
+  "type": 1,
+  "collidable": true,
+  "friction": 0.019999999552965164,
+  "gravity_factor": 0.25,
+  "show_bracket": true,
+  "visible": true,
+  "height": 50.0,
+  "height_scale": 35.20000076293945,
+  "length": 100.0,
+  "material": "Colour_Yellow",
+  "reflection_enabled": true,
+  "rotation": -16.5,
+  "surface": "_10h",
+  "two_way": true
+}

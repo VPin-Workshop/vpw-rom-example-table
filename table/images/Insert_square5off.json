@@ -1,0 +1,8 @@
+{
+  "$type": "image",
+  "import_path": "Insert_square5off.png",
+  "width": 128,
+  "height": 128,
+  "alpha_test": 1.0,
+  "opaque": false
+}

@@ -1,0 +1,3 @@
+# VPX build this pack was last saved with. Update it when you save with a newer beta.
+# The pack format (file_version 1) is still marked preliminary by the VPX team.
+VPX 10.8.1 beta (pack format file_version 1)

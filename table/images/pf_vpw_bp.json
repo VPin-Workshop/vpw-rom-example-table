@@ -1,0 +1,8 @@
+{
+  "$type": "image",
+  "import_path": "vpw_expf_bp_small.webp",
+  "width": 1024,
+  "height": 2048,
+  "alpha_test": 1.0,
+  "opaque": false
+}
