@@ -1,6 +1,6 @@
 {
   "$type": "sound",
-  "import_path": "Rubber_1_Hard.wav",
+  "import_path": "Rubber_1_Hard.opus",
   "output_target": "playfield",
   "volume_offset": 0,
   "left_right_offset": 0,

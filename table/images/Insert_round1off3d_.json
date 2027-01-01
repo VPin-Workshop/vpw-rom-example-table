@@ -1,8 +1,8 @@
 {
   "$type": "image",
-  "import_path": "Insert_round1off3d_.png",
-  "width": 150,
-  "height": 150,
+  "import_path": "Insert_round1off3d_.webp",
+  "width": 152,
+  "height": 152,
   "alpha_test": 1.0,
-  "opaque": false
+  "opaque": true
 }

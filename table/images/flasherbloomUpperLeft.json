@@ -1,7 +1,7 @@
 {
   "$type": "image",
-  "import_path": "flasherbloomUpperLeft.png",
-  "width": 1826,
+  "import_path": "flasherbloomUpperLeft.webp",
+  "width": 1828,
   "height": 4096,
   "alpha_test": 1.0,
   "opaque": false

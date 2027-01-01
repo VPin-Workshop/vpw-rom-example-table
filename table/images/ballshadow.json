@@ -1,7 +1,7 @@
 {
   "$type": "image",
-  "import_path": "ballshadow.png",
-  "width": 249,
+  "import_path": "ballshadow.webp",
+  "width": 248,
   "height": 252,
   "alpha_test": 1.0,
   "opaque": false

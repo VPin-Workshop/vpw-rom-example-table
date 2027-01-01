@@ -7,7 +7,7 @@
   "timer_enabled": false,
   "timer_interval": 34,
   "ui_locked": true,
-  "ui_visible": false,
+  "ui_visible": true,
   "legacy_layer": 4,
   "named_layer": "Lights",
   "part_group": "Lights",

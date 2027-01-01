@@ -1,6 +1,6 @@
 {
   "$type": "image",
-  "import_path": "flippers_shadow.png",
+  "import_path": "flippers_shadow.webp",
   "width": 256,
   "height": 512,
   "alpha_test": 1.0,

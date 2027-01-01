@@ -1,6 +1,6 @@
 {
   "$type": "sound",
-  "import_path": "Apron_Medium_3.wav",
+  "import_path": "Apron_Medium_3.opus",
   "output_target": "playfield",
   "volume_offset": 0,
   "left_right_offset": 0,

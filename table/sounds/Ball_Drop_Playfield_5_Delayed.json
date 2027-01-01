@@ -1,6 +1,6 @@
 {
   "$type": "sound",
-  "import_path": "Ball_Drop_Playfield_5_Delayed.wav",
+  "import_path": "Ball_Drop_Playfield_5_Delayed.opus",
   "output_target": "playfield",
   "volume_offset": 0,
   "left_right_offset": 0,

@@ -1,6 +1,6 @@
 {
   "$type": "sound",
-  "import_path": "Metal_Touch_4.wav",
+  "import_path": "Metal_Touch_4.opus",
   "output_target": "playfield",
   "volume_offset": 0,
   "left_right_offset": 0,

@@ -1,6 +1,6 @@
 {
   "$type": "sound",
-  "import_path": "Spinner.wav",
+  "import_path": "Spinner.opus",
   "output_target": "playfield",
   "volume_offset": 0,
   "left_right_offset": 0,

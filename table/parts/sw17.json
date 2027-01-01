@@ -3,7 +3,7 @@
   "timer_enabled": false,
   "timer_interval": 100,
   "ui_locked": true,
-  "ui_visible": false,
+  "ui_visible": true,
   "legacy_layer": 2,
   "named_layer": "Physics",
   "part_group": "Physics",

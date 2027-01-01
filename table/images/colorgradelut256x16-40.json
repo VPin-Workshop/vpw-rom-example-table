@@ -1,6 +1,6 @@
 {
   "$type": "image",
-  "import_path": "colorgradelut256x16-40.jpg",
+  "import_path": "colorgradelut256x16-40.webp",
   "width": 256,
   "height": 16,
   "alpha_test": -1.0,
